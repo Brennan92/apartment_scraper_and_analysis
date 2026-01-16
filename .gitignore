@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Data files
+Data/raw/denver_apartments.csv
+Data/clean/denver_apartments_cleaned.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+#Notebook checkpoints
+.ipynb_checkpoints
